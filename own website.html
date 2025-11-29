@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Labaguis TechWise Hub</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background:#f0f4f7;
+    }
+
+    header{
+        background:#2563eb;
+        color:white;
+        padding:20px;
+        text-align:center;
+        font-size:28px;
+        font-weight:bold;
+    }
+
+    .container{
+        max-width:1000px;
+        margin:auto;
+        padding:20px;
+    }
+
+    .section-title{
+        font-size:22px;
+        margin-bottom:10px;
+        font-weight:bold;
+        color:#2563eb;
+    }
+
+    .card{
+        background:white;
+        border-radius:12px;
+        padding:20px;
+        margin:15px 0;
+        box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .preview-box{
+        border:2px dashed #2563eb;
+        padding:20px;
+        border-radius:10px;
+        background:#eef4ff;
+    }
+
+    .btn{
+        background:#2563eb;
+        color:white;
+        padding:10px 20px;
+        border:none;
+        border-radius:5px;
+        cursor:pointer;
+        margin-top:10px;
+        font-size:16px;
+    }
+
+    .btn:hover{
+        background:#1e4fd1;
+    }
+</style>
+</head>
+<body>
+
+<header>Labaguis TechWise Hub</header>
+
+<div class="container">
+
+    <div class="card">
+        <div class="section-title">Concept Summary</div>
+        <p><strong>Website Name:</strong> Labaguis TechWise Hub</p>
+        <p><strong>Purpose:</strong> Help beginners understand technology with simple tutorials, guides, and explainers.</p>
+        <p><strong>Audience:</strong> Students, beginners, and tech learners.</p>
+    </div>
+
+    <div class="card">
+        <div class="section-title">Website Sneak Peek</div>
+
+        <div class="preview-box" id="previewBox">
+            <h3>🔥 Featured Tutorial</h3>
+            <p>How to Create Your First Website Using HTML</p>
+            <p>Easy steps, examples, and explanations for beginners!</p>
+        </div>
+
+        <button class="btn" onclick="changeContent()">Show Another Preview</button>
+    </div>
+
+</div>
+
+<script>
+    function changeContent(){
+        const preview = document.getElementById("previewBox");
+
+        const previews = [
+            `<h3>💡 Tech Tip of the Day</h3>
+             <p>Always organize your project files into folders to avoid confusion.</p>`,
+
+            `<h3>📘 Beginner Coding Guide</h3>
+             <p>Learn basic JavaScript functions and how they work.</p>`,
+
+            `<h3>🛠 Simple Project Idea</h3>
+             <p>Create a digital clock using HTML, CSS, and JavaScript.</p>`
+        ];
+
+        // Generate a random preview content
+        preview.innerHTML = previews[Math.floor(Math.random() * previews.length)];
+    }
+</script>
+
+</body>
+</html>
